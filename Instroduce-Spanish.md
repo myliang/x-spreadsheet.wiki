@@ -1,13 +1,6 @@
 # x-spreadsheet
-[![npm package](https://img.shields.io/npm/v/x-data-spreadsheet.svg)](https://www.npmjs.org/package/x-data-spreadsheet)
-[![NPM downloads](http://img.shields.io/npm/dm/x-data-spreadsheet.svg)](https://npmjs.org/package/x-data-spreadsheet)
 
 > Una hoja de cálculo javascript (canvas) para web
-<p align="center">
-  <a href="https://github.com/myliang/x-spreadsheet">
-    <img width="100%" src="https://raw.githubusercontent.com/myliang/x-spreadsheet/master/docs/demo.png">
-  </a>
-</p>
 
 ## Instalación
 ``` shell
@@ -34,13 +27,12 @@ new Spreadsheet('#x-spreadsheet-demo')
 ```javascript
 // opciones predeterminadas
 {
+  showToolbar: true,
+  showGrid: true,
   view: {
-    height: () => document.documentElement.clientHeight - 41,
+    height: () => document.documentElement.clientHeight,
     width: () => document.documentElement.clientWidth,
   },
-  formats: [],
-  fonts: [],
-  formula: [],
   row: {
     len: 100,
     height: 25,
@@ -56,8 +48,8 @@ new Spreadsheet('#x-spreadsheet-demo')
     align: 'left',
     valign: 'middle',
     textwrap: false,
-    textDecoration: 'normal',
-    strikethrough: false,
+    strike: false,
+    underline: false,
     color: '#0a0a0a',
     font: {
       name: 'Helvetica',
@@ -80,6 +72,3 @@ Abre tu navegador y visita http://127.0.0.1:8080.
 
 ## Navegadores Soportados
 Navegadores modernos (chrome, firefox, safari).
-
-## LICENCIA
-MIT
